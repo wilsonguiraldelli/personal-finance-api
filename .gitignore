@@ -32,3 +32,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Projeto
+/bin/
+coverage.out
+.DS_Store
